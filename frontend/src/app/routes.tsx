@@ -1,3 +1,4 @@
+import { LocationDetailsPage } from '../features/locations/pages/LocationDetailsPage'
 import { Navigate, Route, Routes } from 'react-router-dom'
 // AULA 06:
 // Vamos ativar esta página quando criarmos a rota dinâmica de detalhes.
@@ -19,7 +20,7 @@ export function AppRoutes() {
 
       {/* Esta rota mostra que o layout pode ser compartilhado por mais de uma página */}
       <Route path="/locations" element={<LocationsPage />} />
-
+      <Route path="/locations/:locationId" element={<LocationDetailsPage />} />
       {/* Qualquer rota desconhecida volta para a tela principal para evitar tela em branco. */}
       <Route path="*" element={<Navigate to="/equipment" replace />} />
     </Routes>
